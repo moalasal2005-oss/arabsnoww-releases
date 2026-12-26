@@ -1,2 +1,13 @@
-# arabsnoww-releases
-Public release binaries for ArabSnoww (عرب سنو) — Interactive Arabic Winter Desktop App for Windows
+# عرب سنو (ArabSnoww) — الإصدارات الرسمية
+
+تطبيق سطح مكتب تفاعلي لويندوز (Windows 10 / 11 x64) يضيف الثلج الفيزيائي، 15 شخصية عربية لرجل الثلج، الخروف التفاعلي، الأشجار الشتوية، الجرافة والرافعة، ومحرك صوت ASMR شتوي عبر WASAPI.
+
+- **الإصدار الحالي:** `v0.2.0-beta.1` (نسخة محمولة Portable — للتجربة المحلية)
+- **صفحة التطبيق:** https://elassal-web-design.pages.dev/arabsnoww/
+- **المطور:** محمد العسال — العسال ويب ديزاين
+
+## التحميل
+
+راجع قسم [Releases](https://github.com/moalasal2005-oss/arabsnoww-releases/releases) لتحميل ملف التشغيل المباشر (.exe) أو الحزمة المحمولة الكاملة (.zip) مع بصمات SHA-256.
+
+> قريباً على Google Play (بلاي ستور).
